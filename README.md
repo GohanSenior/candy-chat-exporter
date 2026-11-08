@@ -1,6 +1,6 @@
 # Candy Chat Exporter
 
-Exportez l'intégralité d'une conversation Candy.ai dans un fichier texte (.txt) directement depuis votre navigateur.
+> Exportez l'intégralité d'une conversation Candy.ai dans un fichier texte (.txt) directement depuis votre navigateur.
 
 Aucune installation n'est nécessaire. Le script s'exécute depuis les outils de développement du navigateur et génère automatiquement un fichier texte contenant tous les messages de la conversation.
 
