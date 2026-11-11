@@ -56,15 +56,31 @@ Vous devriez voir apparaître une fenêtre similaire à celle-ci.
 
 ## Étape 2 : Récupérer l'identifiant de la conversation
 
-1. Cliquez sur l'onglet **Network**.
-2. S'il n'est pas visible, cliquez sur les **deux flèches `>>`** situées à droite des onglets.
-3. Dans les filtres, sélectionnez **Fetch/XHR** afin d'afficher uniquement les requêtes qui nous intéressent.
-4. Repérez la requête contenant les informations de la conversation.
-5. Relevez l'**ID de la conversation**.
+1. Cliquez dans la barre d'adresse de votre navigateur.
+2. Repérez la partie suivante dans l'URL :
+
+```text
+?conversation_id=XXXXXXXXX
+```
+
+3. Copiez le nombre situé après `conversation_id=`.
+
+Exemple :
+
+```text
+https://candy.ai/fr/conversations/xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx?conversation_id=136202419
+```
+
+Dans cet exemple, l'identifiant de conversation est :
+
+```text
+136202419
+```
 
 ✅ Notez cet identifiant : il vous sera demandé lors de l'exécution du script.
 
 ![Récupération de l'identifiant de conversation](./images/02-conversation-id.png)
+
 
 ---
 
